@@ -47,8 +47,8 @@
     "@types/node": "~20.19.0",
     "@types/react": "^18.2.21",
     "@types/react-dom": "^18.0.6",
-    "@vitejs/plugin-react": "^6.1.2",
-    "@vitest/coverage-istanbul": "^4.1.11",
+    "@vitejs/plugin-react": "^6.3.0",
+    "@vitest/coverage-istanbul": "^4.1.12",
     "eslint": "^9.28.0",
     "eslint-plugin-import": "^2.31.0",
     "gulp": "^5.0.1",
@@ -59,7 +59,7 @@
     "react-dom": "^18.2.0",
     "typescript": "^4.1.2",
     "typescript-eslint": "^8.34.0",
-    "vitest": "^4.1.11"
+    "vitest": "^4.1.12"
   },
   "repository": {
     "type": "git",
